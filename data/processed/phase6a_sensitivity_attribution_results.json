@@ -1,0 +1,368 @@
+{
+  "perturbation_sensitivity": {
+    "bandgap_pbe": {
+      "mean_abs_sensitivity_per_unit": 1.2918168432842685,
+      "std": 1.16272092755644,
+      "perturbation_delta": 0.01139437291104445
+    },
+    "net_magmom_pbe": {
+      "mean_abs_sensitivity_per_unit": 0.06852692383780233,
+      "std": 0.14622675442005506,
+      "perturbation_delta": 0.024770496583996306
+    },
+    "natoms": {
+      "mean_abs_sensitivity_per_unit": 0.0005642878742094155,
+      "std": 0.001981881433043667,
+      "perturbation_delta": 0.2970199495125436
+    },
+    "pld": {
+      "mean_abs_sensitivity_per_unit": 0.03284950181316245,
+      "std": 0.09162937952166977,
+      "perturbation_delta": 0.007871550793921522
+    },
+    "lcd": {
+      "mean_abs_sensitivity_per_unit": 0.023937092349702198,
+      "std": 0.06842460631696429,
+      "perturbation_delta": 0.009441420803750574
+    },
+    "density": {
+      "mean_abs_sensitivity_per_unit": 0.04057960586672681,
+      "std": 0.1511568205461364,
+      "perturbation_delta": 0.004830629825717502
+    },
+    "magpie_MagpieData minimum Number": {
+      "mean_abs_sensitivity_per_unit": 3.055961371187202e-10,
+      "std": 4.229573737609301e-10,
+      "perturbation_delta": 1e-06
+    },
+    "magpie_MagpieData maximum Number": {
+      "mean_abs_sensitivity_per_unit": 0.000942070707689658,
+      "std": 0.004216618403943504,
+      "perturbation_delta": 0.17947227065873161
+    },
+    "magpie_MagpieData range Number": {
+      "mean_abs_sensitivity_per_unit": 0.001621416834698911,
+      "std": 0.006226562923763058,
+      "perturbation_delta": 0.17947227065873161
+    }
+  },
+  "sobol_approx": {
+    "bandgap_pbe": 0.8337514090553013,
+    "net_magmom_pbe": 0.029888958597006132,
+    "natoms": 0.01208266555528292,
+    "pld": 0.010334747121391685,
+    "lcd": 0.0029302672478269663,
+    "density": 0.008485326111710918,
+    "magpie_MagpieData minimum Number": null,
+    "magpie_MagpieData maximum Number": 0.11683059704653494,
+    "magpie_MagpieData range Number": 0.11683059704653494
+  },
+  "hyperparameter_sweep": {
+    "RandomForest": [
+      {
+        "n_estimators": 50,
+        "max_depth": null,
+        "MAE": 0.21836775923507462
+      },
+      {
+        "n_estimators": 50,
+        "max_depth": 10,
+        "MAE": 0.23602884027822923
+      },
+      {
+        "n_estimators": 50,
+        "max_depth": 20,
+        "MAE": 0.21694199470133924
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": null,
+        "MAE": 0.21632499541977612
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 10,
+        "MAE": 0.23467185339499358
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 20,
+        "MAE": 0.21582646129482033
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": null,
+        "MAE": 0.2154712718889928
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": 10,
+        "MAE": 0.23425013528526298
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": 20,
+        "MAE": 0.21553104736821824
+      },
+      {
+        "n_estimators": 600,
+        "max_depth": null,
+        "MAE": 0.21555200289956453
+      },
+      {
+        "n_estimators": 600,
+        "max_depth": 10,
+        "MAE": 0.23408555250413066
+      },
+      {
+        "n_estimators": 600,
+        "max_depth": 20,
+        "MAE": 0.21572198384004124
+      }
+    ],
+    "LightGBM": [
+      {
+        "n_estimators": 50,
+        "learning_rate": 0.01,
+        "MAE": 0.5325044154064127
+      },
+      {
+        "n_estimators": 50,
+        "learning_rate": 0.05,
+        "MAE": 0.2556442554721728
+      },
+      {
+        "n_estimators": 50,
+        "learning_rate": 0.1,
+        "MAE": 0.22932512249043482
+      },
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.01,
+        "MAE": 0.3905088737494058
+      },
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.05,
+        "MAE": 0.228609743661459
+      },
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "MAE": 0.21872158334315137
+      },
+      {
+        "n_estimators": 300,
+        "learning_rate": 0.01,
+        "MAE": 0.24791536061020794
+      },
+      {
+        "n_estimators": 300,
+        "learning_rate": 0.05,
+        "MAE": 0.21301103958652642
+      },
+      {
+        "n_estimators": 300,
+        "learning_rate": 0.1,
+        "MAE": 0.2096939701320512
+      },
+      {
+        "n_estimators": 600,
+        "learning_rate": 0.01,
+        "MAE": 0.22626122028989426
+      },
+      {
+        "n_estimators": 600,
+        "learning_rate": 0.05,
+        "MAE": 0.20737117565434274
+      },
+      {
+        "n_estimators": 600,
+        "learning_rate": 0.1,
+        "MAE": 0.20466636532185856
+      }
+    ]
+  },
+  "feature_group_ablation": {
+    "full_set": 0.2069483726974506,
+    "without_pbe_bandgap": 0.49176645734763663,
+    "without_pbe_magmom": 0.20954846503575902,
+    "without_both_pbe_outputs": 0.4940043085261194
+  },
+  "permutation_importance_agreement": {
+    "spearman_ET_RF": 0.7756139420160589,
+    "spearman_ET_LightGBM": 0.6288495020876351,
+    "spearman_ET_Ridge": 0.4395547956062908,
+    "top5_ExtraTrees": [
+      "bandgap_pbe",
+      "has_tm3d",
+      "net_magmom_pbe",
+      "magpie_MagpieData maximum SpaceGroupNumber",
+      "n_tm3d_species"
+    ],
+    "top5_Ridge": [
+      "magpie_MagpieData mean Row",
+      "bandgap_pbe",
+      "magpie_MagpieData mean CovalentRadius",
+      "magpie_MagpieData avg_dev GSmagmom",
+      "magpie_MagpieData mean GSmagmom"
+    ]
+  },
+  "shap_top10": {
+    "bandgap_pbe": 0.7456568255420633,
+    "magpie_MagpieData mode MeltingT": 0.04325745333336813,
+    "has_tm3d": 0.03867566114986017,
+    "magpie_MagpieData mode MendeleevNumber": 0.029516649705737214,
+    "magpie_MagpieData mean MeltingT": 0.027146165813435184,
+    "net_magmom_pbe": 0.01985898898731647,
+    "magpie_MagpieData range GSmagmom": 0.018800173245089383,
+    "magpie_MagpieData maximum GSmagmom": 0.016780464723004825,
+    "n_tm3d_species": 0.01462680755131067,
+    "magpie_MagpieData avg_dev MeltingT": 0.012915838391332276
+  },
+  "partial_dependence": {
+    "bandgap_pbe": {
+      "grid": [
+        0.53250631,
+        0.7996222164285713,
+        1.0667381228571426,
+        1.3338540292857142,
+        1.6009699357142855,
+        1.8680858421428568,
+        2.1352017485714283,
+        2.4023176549999996,
+        2.669433561428571,
+        2.936549467857142,
+        3.2036653742857135,
+        3.470781280714285,
+        3.7378971871428566,
+        4.005013093571428,
+        4.272128999999999
+      ],
+      "average": [
+        2.0272658967257455,
+        2.4347480760509947,
+        2.601070960049751,
+        2.7814187221548496,
+        2.986307477661691,
+        3.2052401583690924,
+        3.450319609830535,
+        3.7198903232447136,
+        3.9501920423320884,
+        4.22636523954913,
+        4.480548925528607,
+        4.746430681610696,
+        5.0631138214427835,
+        5.376116979056284,
+        5.6782465434126275
+      ]
+    },
+    "magpie_MagpieData mode MeltingT": {
+      "grid": [
+        14.01,
+        53.5,
+        54.8,
+        63.05,
+        388.36,
+        3823.0
+      ],
+      "average": [
+        3.8765711850481965,
+        3.876835026977613,
+        3.8768442522636817,
+        3.876671918879042,
+        3.872140986660448,
+        3.8391418844776126
+      ]
+    },
+    "has_tm3d": {
+      "grid": [
+        0.0,
+        1.0
+      ],
+      "average": [
+        3.7445133174067164,
+        3.8770273067801613
+      ]
+    }
+  },
+  "uq_calibration_bins": [
+    {
+      "bin": 0,
+      "mean_predicted_uncertainty": 0.12571561970050205,
+      "mean_actual_abs_error": 0.08374189262015559,
+      "n": 215
+    },
+    {
+      "bin": 1,
+      "mean_predicted_uncertainty": 0.17051784061325628,
+      "mean_actual_abs_error": 0.11958427225856762,
+      "n": 214
+    },
+    {
+      "bin": 2,
+      "mean_predicted_uncertainty": 0.19140517118831354,
+      "mean_actual_abs_error": 0.13304108601246184,
+      "n": 214
+    },
+    {
+      "bin": 3,
+      "mean_predicted_uncertainty": 0.2081329542387284,
+      "mean_actual_abs_error": 0.15441390693023294,
+      "n": 215
+    },
+    {
+      "bin": 4,
+      "mean_predicted_uncertainty": 0.2242678871994812,
+      "mean_actual_abs_error": 0.17077105029595044,
+      "n": 214
+    },
+    {
+      "bin": 5,
+      "mean_predicted_uncertainty": 0.2417115547132717,
+      "mean_actual_abs_error": 0.18968393109034287,
+      "n": 214
+    },
+    {
+      "bin": 6,
+      "mean_predicted_uncertainty": 0.2655960131121448,
+      "mean_actual_abs_error": 0.20773122976744218,
+      "n": 215
+    },
+    {
+      "bin": 7,
+      "mean_predicted_uncertainty": 0.3228906488006177,
+      "mean_actual_abs_error": 0.23516475232087222,
+      "n": 214
+    },
+    {
+      "bin": 8,
+      "mean_predicted_uncertainty": 0.46756072572046753,
+      "mean_actual_abs_error": 0.3334782078816197,
+      "n": 214
+    },
+    {
+      "bin": 9,
+      "mean_predicted_uncertainty": 0.6722515458985324,
+      "mean_actual_abs_error": 0.5265856253798448,
+      "n": 215
+    }
+  ],
+  "aleatoric_floor_proxy": {
+    "MAE": 0.08374189262015559,
+    "std": 0.09630817218157076
+  },
+  "pca_explained_variance": [
+    0.18779291208422808,
+    0.1476477418318793,
+    0.12849950406598948,
+    0.0804261291194453,
+    0.0565153706640175
+  ],
+  "pca_open_vs_closed": {
+    "PC1_open_mean": 1.3406495077345757,
+    "PC1_closed_mean": -0.20545013629941475,
+    "PC2_open_mean": -1.6040300312720444,
+    "PC2_closed_mean": 0.20606453699358454
+  }
+}

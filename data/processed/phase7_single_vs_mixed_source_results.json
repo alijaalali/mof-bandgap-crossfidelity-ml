@@ -1,0 +1,888 @@
+{
+  "single_source": [
+    {
+      "budget": 0,
+      "n_hse06_labels": 0,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 1.5178786907649253,
+        "LightGBM": 1.5178786907649253,
+        "Ridge": 1.5178786907649253
+      }
+    },
+    {
+      "budget": 20,
+      "n_hse06_labels": 20,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.4862790075497515,
+        "LightGBM": 0.7963808241729168,
+        "Ridge": 256.90625347947184
+      }
+    },
+    {
+      "budget": 20,
+      "n_hse06_labels": 20,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.5126244158053479,
+        "LightGBM": 0.8152818170432796,
+        "Ridge": 1.169058992101486
+      }
+    },
+    {
+      "budget": 20,
+      "n_hse06_labels": 20,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.5375655235587667,
+        "LightGBM": 0.8771554543322395,
+        "Ridge": 1.095941275311642
+      }
+    },
+    {
+      "budget": 20,
+      "n_hse06_labels": 20,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.646399683958335,
+        "LightGBM": 0.8928186139804231,
+        "Ridge": 1.2639747852853414
+      }
+    },
+    {
+      "budget": 20,
+      "n_hse06_labels": 20,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.6713650111551609,
+        "LightGBM": 0.8827323110672574,
+        "Ridge": 0.7289805712484122
+      }
+    },
+    {
+      "budget": 50,
+      "n_hse06_labels": 50,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.3889079080410438,
+        "LightGBM": 0.5401311244799464,
+        "Ridge": 0.8120567639071468
+      }
+    },
+    {
+      "budget": 50,
+      "n_hse06_labels": 50,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.4842360633006842,
+        "LightGBM": 0.6295825629046131,
+        "Ridge": 0.6577389387371659
+      }
+    },
+    {
+      "budget": 50,
+      "n_hse06_labels": 50,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.4095323472885573,
+        "LightGBM": 0.5378098229413676,
+        "Ridge": 0.5360017698408509
+      }
+    },
+    {
+      "budget": 50,
+      "n_hse06_labels": 50,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.46711832891946586,
+        "LightGBM": 0.6482010990303865,
+        "Ridge": 0.5578213459442184
+      }
+    },
+    {
+      "budget": 50,
+      "n_hse06_labels": 50,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.43872572740205223,
+        "LightGBM": 0.6205094247246468,
+        "Ridge": 0.696323497029351
+      }
+    },
+    {
+      "budget": 100,
+      "n_hse06_labels": 100,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.3933735083224494,
+        "LightGBM": 0.44879595825375257,
+        "Ridge": 0.4351150230218652
+      }
+    },
+    {
+      "budget": 100,
+      "n_hse06_labels": 100,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.3367710341604479,
+        "LightGBM": 0.48511419516150334,
+        "Ridge": 0.42885636710650843
+      }
+    },
+    {
+      "budget": 100,
+      "n_hse06_labels": 100,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.3519590054306591,
+        "LightGBM": 0.4478588160957242,
+        "Ridge": 0.3945856847413318
+      }
+    },
+    {
+      "budget": 100,
+      "n_hse06_labels": 100,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.3598716563899256,
+        "LightGBM": 0.4412883350586681,
+        "Ridge": 0.4232711943630925
+      }
+    },
+    {
+      "budget": 100,
+      "n_hse06_labels": 100,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.3477224893423507,
+        "LightGBM": 0.4783033845888682,
+        "Ridge": 0.4444454503787152
+      }
+    },
+    {
+      "budget": 250,
+      "n_hse06_labels": 250,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.31665336293376867,
+        "LightGBM": 0.32587191068723564,
+        "Ridge": 0.3614455889905593
+      }
+    },
+    {
+      "budget": 250,
+      "n_hse06_labels": 250,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.3120617968174754,
+        "LightGBM": 0.3210497734179913,
+        "Ridge": 0.34994129096931625
+      }
+    },
+    {
+      "budget": 250,
+      "n_hse06_labels": 250,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.30973894895988824,
+        "LightGBM": 0.3340443089459909,
+        "Ridge": 0.3563215078302653
+      }
+    },
+    {
+      "budget": 250,
+      "n_hse06_labels": 250,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.3048267825450872,
+        "LightGBM": 0.3267618440291189,
+        "Ridge": 0.3762931957170856
+      }
+    },
+    {
+      "budget": 250,
+      "n_hse06_labels": 250,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.32041875150031124,
+        "LightGBM": 0.3321255647958207,
+        "Ridge": 0.3340431882529674
+      }
+    },
+    {
+      "budget": 500,
+      "n_hse06_labels": 500,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.28854596659514964,
+        "LightGBM": 0.2829654149249023,
+        "Ridge": 0.3321944284400175
+      }
+    },
+    {
+      "budget": 500,
+      "n_hse06_labels": 500,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.2910962464319032,
+        "LightGBM": 0.2844971213921065,
+        "Ridge": 0.3279197023384846
+      }
+    },
+    {
+      "budget": 500,
+      "n_hse06_labels": 500,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.29628089915267386,
+        "LightGBM": 0.2933340723692737,
+        "Ridge": 0.3219132644208728
+      }
+    },
+    {
+      "budget": 500,
+      "n_hse06_labels": 500,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.2899401308442165,
+        "LightGBM": 0.28161436018696867,
+        "Ridge": 0.32902840860974636
+      }
+    },
+    {
+      "budget": 500,
+      "n_hse06_labels": 500,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.2875132702596391,
+        "LightGBM": 0.2811028721231814,
+        "Ridge": 0.32952548997996817
+      }
+    },
+    {
+      "budget": 1000,
+      "n_hse06_labels": 1000,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.26889801363184074,
+        "LightGBM": 0.2590244713026455,
+        "Ridge": 0.31591964713523146
+      }
+    },
+    {
+      "budget": 1000,
+      "n_hse06_labels": 1000,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.275346556887438,
+        "LightGBM": 0.2593794439367589,
+        "Ridge": 0.3175871732272082
+      }
+    },
+    {
+      "budget": 1000,
+      "n_hse06_labels": 1000,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.2751307717754976,
+        "LightGBM": 0.25968516408625825,
+        "Ridge": 0.3233840961304776
+      }
+    },
+    {
+      "budget": 1000,
+      "n_hse06_labels": 1000,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.2768485799860076,
+        "LightGBM": 0.27187183462240344,
+        "Ridge": 0.32024217774074515
+      }
+    },
+    {
+      "budget": 1000,
+      "n_hse06_labels": 1000,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.278673863255597,
+        "LightGBM": 0.26839415721253573,
+        "Ridge": 0.3173691555614419
+      }
+    },
+    {
+      "budget": 2000,
+      "n_hse06_labels": 2000,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.248217686909204,
+        "LightGBM": 0.23835819003572908,
+        "Ridge": 0.3102050732762569
+      }
+    },
+    {
+      "budget": 2000,
+      "n_hse06_labels": 2000,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.25658970782804724,
+        "LightGBM": 0.23986205869537613,
+        "Ridge": 0.3096903893311385
+      }
+    },
+    {
+      "budget": 2000,
+      "n_hse06_labels": 2000,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.250718182737873,
+        "LightGBM": 0.2410491297355956,
+        "Ridge": 0.31292217239543596
+      }
+    },
+    {
+      "budget": 2000,
+      "n_hse06_labels": 2000,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.24450263298973893,
+        "LightGBM": 0.23894122189946165,
+        "Ridge": 0.3130098864972966
+      }
+    },
+    {
+      "budget": 2000,
+      "n_hse06_labels": 2000,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.24902588381529814,
+        "LightGBM": 0.24219576217031566,
+        "Ridge": 0.30806795559028355
+      }
+    },
+    {
+      "budget": 4000,
+      "n_hse06_labels": 4000,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.2332877131405474,
+        "LightGBM": 0.22507975570350797,
+        "Ridge": 0.3061437079860425
+      }
+    },
+    {
+      "budget": 4000,
+      "n_hse06_labels": 4000,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.23647563625621895,
+        "LightGBM": 0.22567046963545545,
+        "Ridge": 0.30571663562789375
+      }
+    },
+    {
+      "budget": 4000,
+      "n_hse06_labels": 4000,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.23218972690298523,
+        "LightGBM": 0.22675969389456588,
+        "Ridge": 0.30541363932378945
+      }
+    },
+    {
+      "budget": 4000,
+      "n_hse06_labels": 4000,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.23198228593283604,
+        "LightGBM": 0.22121311004094452,
+        "Ridge": 0.30702412948882324
+      }
+    },
+    {
+      "budget": 4000,
+      "n_hse06_labels": 4000,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.23633784089707718,
+        "LightGBM": 0.2266037463144071,
+        "Ridge": 0.3067210728696157
+      }
+    },
+    {
+      "budget": "full",
+      "n_hse06_labels": 8574,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.2154712718889928,
+        "LightGBM": 0.21301103958652642,
+        "Ridge": 0.3030806820145403
+      }
+    }
+  ],
+  "mixed_source": [
+    {
+      "budget": 0,
+      "n_hse06_labels": 0,
+      "n_total_train": 17148,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.899028602885572,
+        "LightGBM": 0.8998954007076286,
+        "Ridge": 0.6165625606976147
+      }
+    },
+    {
+      "budget": 20,
+      "n_hse06_labels": 20,
+      "n_total_train": 17168,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.6919200761489424,
+        "LightGBM": 0.3261375721793294,
+        "Ridge": 0.6113129815798339
+      }
+    },
+    {
+      "budget": 20,
+      "n_hse06_labels": 20,
+      "n_total_train": 17168,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.6708965025481965,
+        "LightGBM": 0.33649971476933194,
+        "Ridge": 0.6091772782598769
+      }
+    },
+    {
+      "budget": 20,
+      "n_hse06_labels": 20,
+      "n_total_train": 17168,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.7390516662655463,
+        "LightGBM": 0.35357471912152383,
+        "Ridge": 0.6121088233280534
+      }
+    },
+    {
+      "budget": 20,
+      "n_hse06_labels": 20,
+      "n_total_train": 17168,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.7236086827534205,
+        "LightGBM": 0.32440453973042477,
+        "Ridge": 0.6097857074602647
+      }
+    },
+    {
+      "budget": 20,
+      "n_hse06_labels": 20,
+      "n_total_train": 17168,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.6437360681654226,
+        "LightGBM": 0.3798910344241543,
+        "Ridge": 0.6069644059181571
+      }
+    },
+    {
+      "budget": 50,
+      "n_hse06_labels": 50,
+      "n_total_train": 17198,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.5242554954399867,
+        "LightGBM": 0.32760570854764126,
+        "Ridge": 0.602022961934979
+      }
+    },
+    {
+      "budget": 50,
+      "n_hse06_labels": 50,
+      "n_total_train": 17198,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.516515804388992,
+        "LightGBM": 0.31737162731940477,
+        "Ridge": 0.5951222268442321
+      }
+    },
+    {
+      "budget": 50,
+      "n_hse06_labels": 50,
+      "n_total_train": 17198,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.5079382177503101,
+        "LightGBM": 0.3365587198601416,
+        "Ridge": 0.6007338533441198
+      }
+    },
+    {
+      "budget": 50,
+      "n_hse06_labels": 50,
+      "n_total_train": 17198,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.478438864787001,
+        "LightGBM": 0.34378179646494894,
+        "Ridge": 0.5940789927442633
+      }
+    },
+    {
+      "budget": 50,
+      "n_hse06_labels": 50,
+      "n_total_train": 17198,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.49496352653140485,
+        "LightGBM": 0.3863031299460836,
+        "Ridge": 0.5983343997189561
+      }
+    },
+    {
+      "budget": 100,
+      "n_hse06_labels": 100,
+      "n_total_train": 17248,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.4327762217366288,
+        "LightGBM": 0.34712008772911057,
+        "Ridge": 0.586419887998746
+      }
+    },
+    {
+      "budget": 100,
+      "n_hse06_labels": 100,
+      "n_total_train": 17248,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.3891471382991289,
+        "LightGBM": 0.30100491625085657,
+        "Ridge": 0.5868090871984564
+      }
+    },
+    {
+      "budget": 100,
+      "n_hse06_labels": 100,
+      "n_total_train": 17248,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.3982511478653602,
+        "LightGBM": 0.31775950245216644,
+        "Ridge": 0.5887993197797421
+      }
+    },
+    {
+      "budget": 100,
+      "n_hse06_labels": 100,
+      "n_total_train": 17248,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.4031581983115673,
+        "LightGBM": 0.3182321969383927,
+        "Ridge": 0.5874612328622927
+      }
+    },
+    {
+      "budget": 100,
+      "n_hse06_labels": 100,
+      "n_total_train": 17248,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.41583317666511166,
+        "LightGBM": 0.3256695724763922,
+        "Ridge": 0.5854245473689692
+      }
+    },
+    {
+      "budget": 250,
+      "n_hse06_labels": 250,
+      "n_total_train": 17398,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.30427463456467674,
+        "LightGBM": 0.28717107251423657,
+        "Ridge": 0.5447245255378882
+      }
+    },
+    {
+      "budget": 250,
+      "n_hse06_labels": 250,
+      "n_total_train": 17398,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.30755027576337085,
+        "LightGBM": 0.2815472533806805,
+        "Ridge": 0.5442432855384925
+      }
+    },
+    {
+      "budget": 250,
+      "n_hse06_labels": 250,
+      "n_total_train": 17398,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.3147298952643036,
+        "LightGBM": 0.28720842134877916,
+        "Ridge": 0.5474825345082605
+      }
+    },
+    {
+      "budget": 250,
+      "n_hse06_labels": 250,
+      "n_total_train": 17398,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.3000762527736322,
+        "LightGBM": 0.27442092792802625,
+        "Ridge": 0.5447194600906767
+      }
+    },
+    {
+      "budget": 250,
+      "n_hse06_labels": 250,
+      "n_total_train": 17398,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.3149877360354477,
+        "LightGBM": 0.2812507651018237,
+        "Ridge": 0.5455064756689654
+      }
+    },
+    {
+      "budget": 500,
+      "n_hse06_labels": 500,
+      "n_total_train": 17648,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.2827354582571519,
+        "LightGBM": 0.2553512194443168,
+        "Ridge": 0.4982491049230978
+      }
+    },
+    {
+      "budget": 500,
+      "n_hse06_labels": 500,
+      "n_total_train": 17648,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.2863856745102611,
+        "LightGBM": 0.26102330976115157,
+        "Ridge": 0.49909592114373247
+      }
+    },
+    {
+      "budget": 500,
+      "n_hse06_labels": 500,
+      "n_total_train": 17648,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.28703634926616906,
+        "LightGBM": 0.27060404784148284,
+        "Ridge": 0.5037051507427059
+      }
+    },
+    {
+      "budget": 500,
+      "n_hse06_labels": 500,
+      "n_total_train": 17648,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.2910472835385572,
+        "LightGBM": 0.26939271938211734,
+        "Ridge": 0.5015100850768707
+      }
+    },
+    {
+      "budget": 500,
+      "n_hse06_labels": 500,
+      "n_total_train": 17648,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.2854546618532335,
+        "LightGBM": 0.2591993389742801,
+        "Ridge": 0.49031641638472045
+      }
+    },
+    {
+      "budget": 1000,
+      "n_hse06_labels": 1000,
+      "n_total_train": 18148,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.26565280420864423,
+        "LightGBM": 0.25424980816137494,
+        "Ridge": 0.4446721357055
+      }
+    },
+    {
+      "budget": 1000,
+      "n_hse06_labels": 1000,
+      "n_total_train": 18148,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.26712065082089564,
+        "LightGBM": 0.2527381507334099,
+        "Ridge": 0.4340447354335799
+      }
+    },
+    {
+      "budget": 1000,
+      "n_hse06_labels": 1000,
+      "n_total_train": 18148,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.26707168033271145,
+        "LightGBM": 0.25438339165994384,
+        "Ridge": 0.4379695728355288
+      }
+    },
+    {
+      "budget": 1000,
+      "n_hse06_labels": 1000,
+      "n_total_train": 18148,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.26764227612873165,
+        "LightGBM": 0.26225602831133166,
+        "Ridge": 0.4335530107820221
+      }
+    },
+    {
+      "budget": 1000,
+      "n_hse06_labels": 1000,
+      "n_total_train": 18148,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.27561668417288565,
+        "LightGBM": 0.25464690110318616,
+        "Ridge": 0.4387158111268692
+      }
+    },
+    {
+      "budget": 2000,
+      "n_hse06_labels": 2000,
+      "n_total_train": 19148,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.2472079008006841,
+        "LightGBM": 0.24334504840531393,
+        "Ridge": 0.3910582717388708
+      }
+    },
+    {
+      "budget": 2000,
+      "n_hse06_labels": 2000,
+      "n_total_train": 19148,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.24684732621424102,
+        "LightGBM": 0.2393664829414524,
+        "Ridge": 0.3884688639156089
+      }
+    },
+    {
+      "budget": 2000,
+      "n_hse06_labels": 2000,
+      "n_total_train": 19148,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.2454551730317162,
+        "LightGBM": 0.24143723718076918,
+        "Ridge": 0.3915957552508634
+      }
+    },
+    {
+      "budget": 2000,
+      "n_hse06_labels": 2000,
+      "n_total_train": 19148,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.24251480346082102,
+        "LightGBM": 0.23874807697515346,
+        "Ridge": 0.38820993338449933
+      }
+    },
+    {
+      "budget": 2000,
+      "n_hse06_labels": 2000,
+      "n_total_train": 19148,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.24522630621890498,
+        "LightGBM": 0.24446212852697655,
+        "Ridge": 0.39187301396740165
+      }
+    },
+    {
+      "budget": 4000,
+      "n_hse06_labels": 4000,
+      "n_total_train": 21148,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.23306137976368174,
+        "LightGBM": 0.23593278270560852,
+        "Ridge": 0.3607567913495287
+      }
+    },
+    {
+      "budget": 4000,
+      "n_hse06_labels": 4000,
+      "n_total_train": 21148,
+      "repeat": 1,
+      "mae": {
+        "RandomForest": 0.23448773431125625,
+        "LightGBM": 0.23502473358767448,
+        "Ridge": 0.3589826172633883
+      }
+    },
+    {
+      "budget": 4000,
+      "n_hse06_labels": 4000,
+      "n_total_train": 21148,
+      "repeat": 2,
+      "mae": {
+        "RandomForest": 0.2304672441075872,
+        "LightGBM": 0.23238860069468528,
+        "Ridge": 0.3592976646251254
+      }
+    },
+    {
+      "budget": 4000,
+      "n_hse06_labels": 4000,
+      "n_total_train": 21148,
+      "repeat": 3,
+      "mae": {
+        "RandomForest": 0.2294253007975749,
+        "LightGBM": 0.23293436467142134,
+        "Ridge": 0.36227152900080534
+      }
+    },
+    {
+      "budget": 4000,
+      "n_hse06_labels": 4000,
+      "n_total_train": 21148,
+      "repeat": 4,
+      "mae": {
+        "RandomForest": 0.23530377234763697,
+        "LightGBM": 0.23570585462310503,
+        "Ridge": 0.3614933175756201
+      }
+    },
+    {
+      "budget": "full",
+      "n_hse06_labels": 8574,
+      "n_total_train": 25722,
+      "repeat": 0,
+      "mae": {
+        "RandomForest": 0.21570305183613198,
+        "LightGBM": 0.22346850993479508,
+        "Ridge": 0.3373445072962045
+      }
+    }
+  ]
+}

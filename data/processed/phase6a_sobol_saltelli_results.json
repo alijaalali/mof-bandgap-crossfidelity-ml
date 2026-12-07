@@ -1,0 +1,174 @@
+{
+  "method": "Saltelli-sampled Sobol (SALib sobol sampler/analyzer), N=4096 base samples, calc_second_order=True",
+  "n_evaluations": 81920,
+  "varied_features": [
+    "bandgap_pbe",
+    "net_magmom_pbe",
+    "natoms",
+    "pld",
+    "lcd",
+    "density",
+    "magpie_MagpieData minimum Number",
+    "magpie_MagpieData maximum Number",
+    "magpie_MagpieData range Number"
+  ],
+  "bounds_1st_99th_percentile": {
+    "bandgap_pbe": [
+      0.21643938,
+      4.90197244
+    ],
+    "net_magmom_pbe": [
+      0.0,
+      12.0
+    ],
+    "natoms": [
+      27.0,
+      148.0
+    ],
+    "pld": [
+      0.5885509000000001,
+      4.2902984
+    ],
+    "lcd": [
+      1.3406619,
+      5.6942974
+    ],
+    "density": [
+      1.1901487856400002,
+      3.5354396388699993
+    ],
+    "magpie_MagpieData minimum Number": [
+      1.0,
+      1.000001
+    ],
+    "magpie_MagpieData maximum Number": [
+      8.0,
+      92.0
+    ],
+    "magpie_MagpieData range Number": [
+      7.0,
+      91.0
+    ]
+  },
+  "background_held_at_training_median": true,
+  "S1_first_order": {
+    "bandgap_pbe": 0.9967582353188913,
+    "net_magmom_pbe": 0.0005386280606348017,
+    "natoms": -6.075733132034493e-06,
+    "pld": -3.487580364402434e-05,
+    "lcd": -1.0907667653430842e-05,
+    "density": 5.8476179423889456e-05,
+    "magpie_MagpieData minimum Number": 0.0,
+    "magpie_MagpieData maximum Number": -2.953299171129299e-05,
+    "magpie_MagpieData range Number": -2.3766194101080375e-05
+  },
+  "S1_conf": {
+    "bandgap_pbe": 0.038613177829513366,
+    "net_magmom_pbe": 0.0021368522103525954,
+    "natoms": 0.00022534580924240703,
+    "pld": 0.00029795947571492105,
+    "lcd": 0.0002430645728936878,
+    "density": 0.00015703805557280522,
+    "magpie_MagpieData minimum Number": 0.0,
+    "magpie_MagpieData maximum Number": 0.00015976300591752786,
+    "magpie_MagpieData range Number": 0.00013450321874231358
+  },
+  "ST_total_order": {
+    "bandgap_pbe": 0.998751022408561,
+    "net_magmom_pbe": 0.0024838822676127434,
+    "natoms": 2.1019259037232463e-05,
+    "pld": 4.019452006013747e-05,
+    "lcd": 3.3687683504095503e-05,
+    "density": 1.3848489504261639e-05,
+    "magpie_MagpieData minimum Number": 0.0,
+    "magpie_MagpieData maximum Number": 1.62860831771916e-05,
+    "magpie_MagpieData range Number": 1.2000236518090891e-05
+  },
+  "ST_conf": {
+    "bandgap_pbe": 0.03107785515275181,
+    "net_magmom_pbe": 0.00027748207681982075,
+    "natoms": 1.5655204635943165e-06,
+    "pld": 3.322340246379939e-06,
+    "lcd": 3.4625585802957083e-06,
+    "density": 7.687104666323726e-07,
+    "magpie_MagpieData minimum Number": 0.0,
+    "magpie_MagpieData maximum Number": 1.3678822926696926e-06,
+    "magpie_MagpieData range Number": 9.503827455514224e-07
+  },
+  "S2_second_order_interactions": {
+    "bandgap_pbe__net_magmom_pbe": 0.0018040997593550966,
+    "bandgap_pbe__natoms": -0.00010674993401861663,
+    "bandgap_pbe__pld": -0.00011482003592611654,
+    "bandgap_pbe__lcd": -8.464165577526997e-05,
+    "bandgap_pbe__density": -0.000172048497165673,
+    "bandgap_pbe__magpie_MagpieData minimum Number": -0.00014839133118060843,
+    "bandgap_pbe__magpie_MagpieData maximum Number": -0.00013649786723943458,
+    "bandgap_pbe__magpie_MagpieData range Number": -7.479779898341911e-05,
+    "net_magmom_pbe__natoms": 0.00047834171116250645,
+    "net_magmom_pbe__pld": 0.00045142094936964964,
+    "net_magmom_pbe__lcd": 0.00047329896596653797,
+    "net_magmom_pbe__density": 0.0004796559184246474,
+    "net_magmom_pbe__magpie_MagpieData minimum Number": 0.00047775121984374163,
+    "net_magmom_pbe__magpie_MagpieData maximum Number": 0.00047432905159607415,
+    "net_magmom_pbe__magpie_MagpieData range Number": 0.00047381623724241127,
+    "natoms__pld": -4.677414699140555e-05,
+    "natoms__lcd": -4.649083427252206e-05,
+    "natoms__density": -4.708742827393871e-05,
+    "natoms__magpie_MagpieData minimum Number": -4.674061739043945e-05,
+    "natoms__magpie_MagpieData maximum Number": -4.723582601364209e-05,
+    "natoms__magpie_MagpieData range Number": -4.699196390459256e-05,
+    "pld__lcd": -0.0003551227673180057,
+    "pld__density": -0.00035442276249789974,
+    "pld__magpie_MagpieData minimum Number": -0.0003534389864241218,
+    "pld__magpie_MagpieData maximum Number": -0.0003537216438435371,
+    "pld__magpie_MagpieData range Number": -0.00035369246102534324,
+    "lcd__density": 2.216938403561712e-06,
+    "lcd__magpie_MagpieData minimum Number": 1.561626422921116e-06,
+    "lcd__magpie_MagpieData maximum Number": 1.1352671116176028e-06,
+    "lcd__magpie_MagpieData range Number": 2.6976608424310784e-06,
+    "density__magpie_MagpieData minimum Number": -8.019449933445062e-05,
+    "density__magpie_MagpieData maximum Number": -7.989900345366581e-05,
+    "density__magpie_MagpieData range Number": -8.057140616196322e-05,
+    "magpie_MagpieData minimum Number__magpie_MagpieData maximum Number": -3.9979955110402976e-19,
+    "magpie_MagpieData minimum Number__magpie_MagpieData range Number": -8.876905287225068e-19,
+    "magpie_MagpieData maximum Number__magpie_MagpieData range Number": 4.976743723536257e-05
+  },
+  "S2_conf": {
+    "bandgap_pbe__net_magmom_pbe": 0.03818356104190785,
+    "bandgap_pbe__natoms": 0.03854892173966621,
+    "bandgap_pbe__pld": 0.03845114114056776,
+    "bandgap_pbe__lcd": 0.03855654335551802,
+    "bandgap_pbe__density": 0.038528458378046,
+    "bandgap_pbe__magpie_MagpieData minimum Number": 0.038523965189746545,
+    "bandgap_pbe__magpie_MagpieData maximum Number": 0.038531232549956024,
+    "bandgap_pbe__magpie_MagpieData range Number": 0.03851007072051746,
+    "net_magmom_pbe__natoms": 0.003010170826277969,
+    "net_magmom_pbe__pld": 0.003009965304763516,
+    "net_magmom_pbe__lcd": 0.0030075511210876536,
+    "net_magmom_pbe__density": 0.0030111767973456547,
+    "net_magmom_pbe__magpie_MagpieData minimum Number": 0.003010026650529532,
+    "net_magmom_pbe__magpie_MagpieData maximum Number": 0.0030110714122315394,
+    "net_magmom_pbe__magpie_MagpieData range Number": 0.0030094761873184083,
+    "natoms__pld": 0.00033632559423660735,
+    "natoms__lcd": 0.00033660056854518434,
+    "natoms__density": 0.000336378278720008,
+    "natoms__magpie_MagpieData minimum Number": 0.00033637075449404033,
+    "natoms__magpie_MagpieData maximum Number": 0.00033639766706075743,
+    "natoms__magpie_MagpieData range Number": 0.00033623337461768357,
+    "pld__lcd": 0.0004078730179907678,
+    "pld__density": 0.0004079397049108395,
+    "pld__magpie_MagpieData minimum Number": 0.0004080596265513547,
+    "pld__magpie_MagpieData maximum Number": 0.00040825529545482494,
+    "pld__magpie_MagpieData range Number": 0.00040827567490504184,
+    "lcd__density": 0.0003839439488591851,
+    "lcd__magpie_MagpieData minimum Number": 0.0003839385313736033,
+    "lcd__magpie_MagpieData maximum Number": 0.00038374794012456233,
+    "lcd__magpie_MagpieData range Number": 0.00038377501504395555,
+    "density__magpie_MagpieData minimum Number": 0.00019523956175085505,
+    "density__magpie_MagpieData maximum Number": 0.00019529407906895783,
+    "density__magpie_MagpieData range Number": 0.0001952645093352031,
+    "magpie_MagpieData minimum Number__magpie_MagpieData maximum Number": 1.8759593560581576e-18,
+    "magpie_MagpieData minimum Number__magpie_MagpieData range Number": 1.9599887366944997e-18,
+    "magpie_MagpieData maximum Number__magpie_MagpieData range Number": 0.0002924203189669473
+  }
+}
