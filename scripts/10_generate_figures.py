@@ -62,7 +62,7 @@ def figure_1_budget_curve():
     bm_plot = np.where(bm == 0, 1, bm)
 
     fig, ax = plt.subplots(1, 1, figsize=(4.6, 3.4))
-    ax.plot(bs_plot, m_single, "-o", color=COLOR_SINGLE, label="Single-fidelity source (this paper)",
+    ax.plot(bs_plot, m_single, "-o", color=COLOR_SINGLE, label="Single-fidelity source (this pipeline)",
             markersize=4, linewidth=1.4)
     ax.fill_between(bs_plot, lo_s, hi_s, color=COLOR_SINGLE, alpha=0.15)
     ax.plot(bm_plot, m_mixed, "-s", color=COLOR_MIXED, label="Mixed-fidelity source (GeSS-style pooling)",
