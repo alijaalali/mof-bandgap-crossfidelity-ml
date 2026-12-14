@@ -48,10 +48,11 @@ _, _, w1, hh1, cx1, cy1 = box((3.0, y1), 10.0, h1,
 # ---- Row 2: two parallel tracks ----
 y2 = 11.55
 h2b = 1.6
-_, _, w2, h2, cx2, cy2 = box((0.3, y2), 7.4, h2b,
+W2, G2 = 7.15, 1.1
+_, _, w2, h2, cx2, cy2 = box((0.3, y2), W2, h2b,
     "In-distribution benchmark\n14 regressor families, composition\n+ structural features",
     GRAY2, fontsize=15)
-_, _, w3, h3, cx3, cy3 = box((8.3, y2), 7.4, h2b,
+_, _, w3, h3, cx3, cy3 = box((0.3 + W2 + G2, y2), W2, h2b,
     "PBE-anchored cross-fidelity transfer\n(naive reuse, global shift,\ntrained calibration)",
     GRAY2, fontsize=15)
 
@@ -61,10 +62,10 @@ arrow((cx1 + 1.5, cy1 - h1 / 2), (cx3, cy3 + h2b / 2), connectionstyle="arc3,rad
 # ---- Row 3: results of each track ----
 y3 = 9.2
 h3b = 1.65
-_, _, w4, h4, cx4, cy4 = box((0.3, y3), 7.4, h3b,
+_, _, w4, h4, cx4, cy4 = box((0.3, y3), W2, h3b,
     "Composition carries the signal;\ncalibration cuts zero-PBE error\nroughly in half (0.510$\\to$0.216 eV)",
     GREEN, fontsize=14.5)
-_, _, w5, h5, cx5, cy5 = box((8.3, y3), 7.4, h3b,
+_, _, w5, h5, cx5, cy5 = box((0.3 + W2 + G2, y3), W2, h3b,
     "Remaining error concentrates in\nopen-shell 3$d$-TM MOFs: 0.363 vs.\n0.187 eV ($p=6.7\\times10^{-21}$)",
     RED, fontsize=14.5)
 
@@ -93,15 +94,16 @@ arrow((cx6, cy6 - h4b / 2), (cx7, cy7 + h5b / 2))
 # ---- Bottom row: three corroborating-robustness-check boxes ----
 y6 = 0.3
 h6b = 1.9
-_, _, w8, h8, cx8, cy8 = box((0.2, y6), 4.9, h6b,
+W3, G3 = 4.5, 0.9
+_, _, w8, h8, cx8, cy8 = box((0.3, y6), W3, h6b,
     "Leave-one-metal-out\nextrapolation confirms the\nsame failure independently",
-    DARKBLUE, fontsize=14)
-_, _, w9, h9, cx9, cy9 = box((5.55, y6), 4.9, h6b,
+    DARKBLUE, fontsize=13.5)
+_, _, w9, h9, cx9, cy9 = box((0.3 + W3 + G3, y6), W3, h6b,
     "Multi-task training finds\nno exploitable cross-fidelity\nsignal to share",
-    DARKBLUE, fontsize=14)
-_, _, w10, h10, cx10, cy10 = box((10.9, y6), 4.9, h6b,
+    DARKBLUE, fontsize=13.5)
+_, _, w10, h10, cx10, cy10 = box((0.3 + 2 * (W3 + G3), y6), W3, h6b,
     "Removing influential training\npoints leaves the open-shell\ngap essentially unchanged",
-    DARKBLUE, fontsize=14)
+    DARKBLUE, fontsize=13.5)
 
 arrow((cx7 - 2.8, cy7 - h5b / 2), (cx8, cy8 + h6b / 2), connectionstyle="arc3,rad=0.15")
 arrow((cx7, cy7 - h5b / 2), (cx9, cy9 + h6b / 2))
