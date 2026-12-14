@@ -40,6 +40,10 @@ included, since QMOF is released under a CC BY 4.0 license.
    mixed-fidelity source comparison.
 10. `10_generate_figures.py` -- the seven main-text figures.
 11. `11_si_figures.py` -- the seven Supporting Information figures.
+12. `12_multitask_and_influence.py` -- a multi-task joint-fidelity
+    prediction ablation against the single-task baselines, and a
+    Cook's-distance influence-cleaning check on the main HSE06 task,
+    refitting with the most influential training rows removed.
 
 Run in this order from the top-level project directory; each script reads
 from `data/` and writes to `data/processed/`.

@@ -1,0 +1,33 @@
+{
+  "multitask_ablation": {
+    "bandgap_hle17": {
+      "single_task_mae_mean": 0.1728005377991293,
+      "single_task_mae_std": 0.0028939634600313765,
+      "multi_task_mae_mean": 0.1756147228631063,
+      "multi_task_mae_std": 0.0029850823330368112
+    },
+    "bandgap_hse06_10hf": {
+      "single_task_mae_mean": 0.09943740385587685,
+      "single_task_mae_std": 0.002101403568120581,
+      "multi_task_mae_mean": 0.09729583661582708,
+      "multi_task_mae_std": 0.0022105361136472894
+    },
+    "bandgap_hse06": {
+      "single_task_mae_mean": 0.21409856622761195,
+      "single_task_mae_std": 0.0047956260768267575,
+      "multi_task_mae_mean": 0.21439873234172882,
+      "multi_task_mae_std": 0.004932275319998824
+    }
+  },
+  "influence_cleaning": {
+    "n_total": 10718,
+    "n_flagged_top1pct": 108,
+    "n_flagged_open_shell": 14,
+    "n_flagged_closed_shell": 94,
+    "n_removed_from_training_fold": 88,
+    "mae_open_with_flagged": 0.36178776116935457,
+    "mae_closed_with_flagged": 0.19633282814346026,
+    "mae_open_without_flagged": 0.3581718453897847,
+    "mae_closed_without_flagged": 0.19890023769866405
+  }
+}
