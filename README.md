@@ -45,6 +45,9 @@ included, since QMOF is released under a CC BY 4.0 license.
     Cook's-distance influence-cleaning check on the main HSE06 task,
     refitting with the most influential training rows removed.
 13. `13_schematic_figure.py` -- produces the study-design overview figure.
+14. `14_parity_scatter.py` -- predicted-vs-true parity scatter for the
+    full-budget calibrated transfer model, colored by open-shell vs.
+    closed-shell status.
 
 Run in this order from the top-level project directory; each script reads
 from `data/` and writes to `data/processed/`.
