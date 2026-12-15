@@ -6,7 +6,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-BASE = Path("/glade/work/ajalali/24 - MOFBandGap-CrossFidelity-ML-project")
+BASE = Path(__file__).resolve().parents[1]
 PROCESSED = BASE / "data" / "processed"
 FIGDIR = BASE / "figures"
 FIGDIR.mkdir(parents=True, exist_ok=True)
